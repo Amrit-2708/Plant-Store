@@ -1,0 +1,528 @@
+[
+  {
+    "name": "Money Plant (Pothos)",
+    "price": 699,
+    "categories": [
+      "Indoor",
+      "Air Purifying",
+      "Home Decor",
+      "Low Light"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Snake Plant (Sansevieria)",
+    "price": 899,
+    "categories": [
+      "Indoor",
+      "Air Purifying",
+      "Low Light",
+      "Office"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Spider Plant",
+    "price": 249,
+    "categories": [
+      "Indoor",
+      "Air Purifying",
+      "Hanging"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Peace Lily",
+    "price": 179,
+    "categories": [
+      "Indoor",
+      "Air Purifying",
+      "Flowering"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Areca Palm",
+    "price": 899,
+    "categories": [
+      "Indoor",
+      "Air Purifying",
+      "Home Decor"
+    ],
+    "inStock": false,
+    "imageUrl": ""
+  },
+  {
+    "name": "ZZ Plant",
+    "price": 349,
+    "categories": [
+      "Indoor",
+      "Low Light",
+      "Office"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Aloe Vera",
+    "price": 249,
+    "categories": [
+      "Indoor",
+      "Succulent",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Jade Plant (Crassula)",
+    "price": 449,
+    "categories": [
+      "Indoor",
+      "Succulent",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Rubber Plant (Ficus elastica)",
+    "price": 399,
+    "categories": [
+      "Indoor",
+      "Home Decor",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Fiddle Leaf Fig",
+    "price": 699,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": false,
+    "imageUrl": ""
+  },
+  {
+    "name": "Boston Fern",
+    "price": 399,
+    "categories": [
+      "Indoor",
+      "Hanging",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Lucky Bamboo",
+    "price": 599,
+    "categories": [
+      "Indoor",
+      "Home Decor",
+      "Low Light"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Philodendron Heartleaf",
+    "price": 899,
+    "categories": [
+      "Indoor",
+      "Hanging",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Dracaena Compacta",
+    "price": 249,
+    "categories": [
+      "Indoor",
+      "Air Purifying",
+      "Office"
+    ],
+    "inStock": false,
+    "imageUrl": ""
+  },
+  {
+    "name": "Aglaonema (Chinese Evergreen)",
+    "price": 699,
+    "categories": [
+      "Indoor",
+      "Low Light",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Calathea Medallion",
+    "price": 349,
+    "categories": [
+      "Indoor",
+      "Home Decor",
+      "Low Light"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Syngonium (Arrowhead)",
+    "price": 599,
+    "categories": [
+      "Indoor",
+      "Hanging",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Schefflera (Umbrella Plant)",
+    "price": 399,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Dieffenbachia (Dumb Cane)",
+    "price": 799,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Anthurium Red",
+    "price": 799,
+    "categories": [
+      "Indoor",
+      "Flowering",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Echeveria 'Lola'",
+    "price": 149,
+    "categories": [
+      "Succulent",
+      "Outdoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Haworthia Fasciata",
+    "price": 149,
+    "categories": [
+      "Succulent",
+      "Indoor",
+      "Low Light"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Sedum Morganianum (Burro's Tail)",
+    "price": 549,
+    "categories": [
+      "Succulent",
+      "Hanging",
+      "Outdoor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Kalanchoe Blossfeldiana",
+    "price": 549,
+    "categories": [
+      "Succulent",
+      "Flowering",
+      "Indoor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Crassula Ovata 'Gollum'",
+    "price": 249,
+    "categories": [
+      "Succulent",
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Opuntia (Prickly Pear Cactus)",
+    "price": 349,
+    "categories": [
+      "Cactus",
+      "Outdoor",
+      "Succulent"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Mammillaria Cactus",
+    "price": 179,
+    "categories": [
+      "Cactus",
+      "Indoor",
+      "Succulent"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Golden Barrel Cactus",
+    "price": 299,
+    "categories": [
+      "Cactus",
+      "Outdoor",
+      "Succulent"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Bonsai Ficus",
+    "price": 349,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Ponytail Palm",
+    "price": 449,
+    "categories": [
+      "Indoor",
+      "Succulent",
+      "Home Decor"
+    ],
+    "inStock": false,
+    "imageUrl": ""
+  },
+  {
+    "name": "Pilea Peperomioides (Chinese Money Plant)",
+    "price": 299,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Monstera Deliciosa",
+    "price": 449,
+    "categories": [
+      "Indoor",
+      "Home Decor",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Rubber Plant 'Tineke'",
+    "price": 199,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": false,
+    "imageUrl": ""
+  },
+  {
+    "name": "Philodendron Birkin",
+    "price": 179,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Calathea Orbifolia",
+    "price": 349,
+    "categories": [
+      "Indoor",
+      "Home Decor",
+      "Low Light"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Peperomia Obtusifolia",
+    "price": 699,
+    "categories": [
+      "Indoor",
+      "Low Light"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Ficus Benjamina (Weeping Fig)",
+    "price": 179,
+    "categories": [
+      "Indoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Areca Palm XL",
+    "price": 349,
+    "categories": [
+      "Indoor",
+      "Home Decor",
+      "Air Purifying"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Hoya Carnosa (Wax Plant)",
+    "price": 799,
+    "categories": [
+      "Indoor",
+      "Hanging"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Tradescantia Zebrina",
+    "price": 499,
+    "categories": [
+      "Indoor",
+      "Hanging",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "String of Pearls (Senecio rowleyanus)",
+    "price": 349,
+    "categories": [
+      "Succulent",
+      "Hanging",
+      "Indoor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "String of Hearts (Ceropegia woodii)",
+    "price": 599,
+    "categories": [
+      "Indoor",
+      "Hanging",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Coleus Mix",
+    "price": 249,
+    "categories": [
+      "Outdoor",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Bougainvillea Pink",
+    "price": 449,
+    "categories": [
+      "Outdoor",
+      "Flowering"
+    ],
+    "inStock": false,
+    "imageUrl": ""
+  },
+  {
+    "name": "Hibiscus Red",
+    "price": 399,
+    "categories": [
+      "Outdoor",
+      "Flowering"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Jasmine (Mogra)",
+    "price": 449,
+    "categories": [
+      "Outdoor",
+      "Flowering",
+      "Fragrant"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Rose Mini",
+    "price": 349,
+    "categories": [
+      "Outdoor",
+      "Flowering"
+    ],
+    "inStock": false,
+    "imageUrl": ""
+  },
+  {
+    "name": "Lavender",
+    "price": 249,
+    "categories": [
+      "Outdoor",
+      "Fragrant",
+      "Home Decor"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  },
+  {
+    "name": "Basil (Tulsi)",
+    "price": 549,
+    "categories": [
+      "Outdoor",
+      "Herb"
+    ],
+    "inStock": true,
+    "imageUrl": ""
+  }
+]
