@@ -28,7 +28,7 @@ A mini plant catalog with search, filter, and an admin form to add plants.
 ### 1) Backend
 
 ```bash
-cd backend
+cd server
 cp .env.example .env
 # Edit .env and set MONGODB_URI (local or Atlas). Default for local dev:
 # MONGODB_URI=mongodb://127.0.0.1:27017/mini_plant_store
@@ -47,7 +47,7 @@ npm run dev    # starts server on http://localhost:4000
 ### 2) Frontend
 
 ```bash
-cd frontend
+cd client
 echo "VITE_API_URL=http://localhost:4000/api" > .env
 npm install
 npm run dev   # opens http://localhost:5173
